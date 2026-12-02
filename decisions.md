@@ -1,4 +1,4 @@
-# Transaction decisions
-- APPROVE: Required checks passed, so the transaction can proceed automatically.
-- VERIFY: The transaction needs manual review because the checks are inconclusive.
-- DECLINE: The transaction failed a required check, so it must be rejected.
+- APPROVE: merge the change
+- APPROVE: reject the change
+- VERIFY: run the tests
+- DECLINE: close the proposal
